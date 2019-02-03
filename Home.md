@@ -8,7 +8,7 @@ Primary components will be:
 * **HTML Processing**: converts HTML from crawler into TextTree format
 * **Text cleaning/filters**: breaking down natural language text into normalized text for consumption by NLP modules
 * **Natural language processing**: interpreting text content and assessing how relevant it is based on user's search query
-* **Index / Database**: persistent storage ... probably a simple key/value store like Redis
+* **Index / Database**: persistent storage
 * **Graph tools**: analysis and manipulation of graph data structures (in particular link/URL graphs and graph-based language models)
 * **UI**: a flask-based web interface for submitting search queries, viewing results/data, interactively training language/ML models, configuration, etc
 
